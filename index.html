@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed & Alaa | Wedding Invitation</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050300;color:#fff;font-family:Georgia,serif;overflow-x:hidden;text-align:center}
+.gold{background:linear-gradient(180deg,#fff2c9,#e8c87a 40%,#9a7b2d);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.topbar{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;z-index:10;background:linear-gradient(180deg,rgba(0,0,0,.85),transparent)}
+.icon{width:42px;height:42px;border:1px solid #c9a86a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#e8c87a;background:rgba(0,0,0,.5);cursor:pointer}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:90px 22px 40px;position:relative}
+.particle{position:absolute;width:5px;height:5px;background:#e8c87a;border-radius:50%;opacity:.7;animation:float 6s infinite ease-in-out}
+@keyframes float{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-30px);opacity:1}}
+.frame{position:absolute;inset:18px;border:1px solid rgba(201,168,106,.35);pointer-events:none}
+.bismillah{font-size:20px;color:#e8c87a;margin-bottom:30px;line-height:1.8}
+h1{font-size:64px;line-height:.95;letter-spacing:1px;font-weight:400}
+h1 i{font-size:38px;display:block;font-style:italic}
+.sub{font-size:14px;color:#ccc;line-height:1.7;margin:22px 0;max-width:300px}
+.date-box{border:1px solid #8a6f3a;padding:16px 20px;margin:10px 0 22px;width:100%;max-width:340px;background:rgba(20,14,4,.6)}
+.date-box small{color:#c9a86a;font-size:11px;letter-spacing:2px}
+.date-box b{font-size:19px;letter-spacing:1px;font-weight:400}
+.btn{display:inline-block;background:#2a1f08;border:1px solid #c9a86a;color:#e8c87a;padding:14px 38px;border-radius:30px;font-size:13px;letter-spacing:2px;text-decoration:none;margin-top:8px;cursor:pointer}
+.section{padding:60px 22px;position:relative}
+.divider{display:flex;align-items:center;justify-content:center;gap:10px;color:#c9a86a;margin:14px 0}
+.divider:before,.divider:after{content:"";width:60px;height:1px;background:#6b5426}
+h2{font-size:32px;font-weight:400}
+.count{display:flex;justify-content:center;gap:10px;margin:25px 0}
+.cbox{border:1px solid #3a2d12;background:#0d0a04;padding:14px 0;width:72px;border-radius:10px}
+.cbox b{font-size:26px;color:#e8c87a;display:block}
+.cbox span{font-size:10px;letter-spacing:1px;color:#aaa}
+.venue{font-size:18px;line-height:1.8}
+.map{width:100%;max-width:340px;height:220px;border:1px solid #3a2d12;border-radius:12px;overflow:hidden;margin:18px auto}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.9)}
+.footer{padding:50px 20px 80px}
+</style>
+</head>
+<body>
+<audio id="song" loop preload="auto" playsinline>
+<source src="samo.mp3" type="audio/mpeg">
+</audio>
+
+<div class="topbar">
+<div class="icon" onclick="toggleSong()">♫</div>
+<div style="font-size:18px;color:#e8c87a">بسم الله الرحمن الرحيم</div>
+<div class="icon">☰</div>
+</div>
+
+<div class="hero">
+<div class="frame"></div>
+<span class="particle" style="top:20%;left:15%"></span><span class="particle" style="top:30%;right:12%;animation-delay:1s"></span><span class="particle" style="top:60%;left:10%;animation-delay:2s"></span><span class="particle" style="top:75%;right:18%;animation-delay:.5s"></span>
+<div class="bismillah">بسم الله الرحمن الرحيم</div>
+<h1><span class="gold">Mohamed</span><i class="gold">&</i><span class="gold">Alaa</span></h1>
+<p class="sub">Together with their families,<br>they invite you to celebrate their wedding</p>
+<div class="date-box"><small>THURSDAY</small><br><b>DECEMBER 31, 2026</b></div>
+<button class="btn" onclick="toggleSong()" id="songBtn">▶ PLAY SONG</button><br>
+<a href="#details" class="btn">VIEW INVITATION</a>
+<div style="margin-top:20px;color:#c9a86a">⌄</div>
+</div>
+
+<div class="section" id="details">
+<p style="color:#aaa;letter-spacing:2px;font-size:13px">Until we celebrate</p>
+<div class="divider">○</div>
+<p style="font-size:20px;color:#ddd">Today is the day</p>
+<h2 class="gold" style="margin-top:12px">Our Wedding Day</h2>
+<div class="divider">○</div>
+<p style="font-size:18px">DECEMBER 31, 2026</p>
+<p style="color:#c9a86a;margin-top:8px">7:00 PM - 11:00 PM</p>
+<div class="count">
+<div class="cbox"><b id="d">00</b><span>DAYS</span></div>
+<div class="cbox"><b id="h">00</b><span>HOURS</span></div>
+<div class="cbox"><b id="m">00</b><span>MINUTES</span></div>
+<div class="cbox"><b id="s">00</b><span>SECONDS</span></div>
+</div>
+</div>
+
+<div class="section">
+<h2 class="gold">The Venue</h2>
+<div class="divider">○</div>
+<p class="venue">Al Malika Hall<br><span style="color:#aaa;font-size:15px">Al Jabal Street - Madinet Al Mawazfeen</span></p>
+<div class="map"><iframe src="https://maps.google.com/maps?q=Al%20Malika%20Hall&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe></div>
+<a class="btn" href="https://maps.app.goo.gl/qfbFJMz3NLmyuKyMA?g_st=aw" target="_blank">GET DIRECTIONS</a>
+</div>
+
+<div class="footer">
+<p class="gold" style="font-size:22px">Mohamed & Alaa</p>
+<p style="color:#888;font-size:12px;letter-spacing:2px;margin-top:8px">DECEMBER 31, 2026</p>
+<p style="color:#c9a86a;margin-top:18px">We can't wait to celebrate with you</p>
+</div>
+
+<script>
+const target=new Date("2026-12-31T19:00:00").getTime();
+function update(){const now=new Date().getTime();const diff=target-now;if(diff<0)return;
+document.getElementById("d").innerText=Math.floor(diff/(1000*60*60*24));
+document.getElementById("h").innerText=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+document.getElementById("m").innerText=Math.floor((diff%(1000*60*60))/(1000*60));
+document.getElementById("s").innerText=Math.floor((diff%(1000*60))/1000);}
+setInterval(update,1000);update();
+function toggleSong(){
+var s=document.getElementById('song');
+var b=document.getElementById('songBtn');
+if(s.paused){s.play().then(()=>{b.innerText="⏸ PAUSE SONG";}).catch(()=>{alert("Song file not found. Make sure samo.mp3 is next to index.html");});}
+else{s.pause();b.innerText="▶ PLAY SONG";}
+}
+</script>
+</body>
+</html>
