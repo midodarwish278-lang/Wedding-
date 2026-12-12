@@ -72,13 +72,12 @@ body{font-family:'Cormorant Garamond',serif;background:#0a0805;color:#f5ead0;ove
 
 <div class="footer">Mohamed & Alaa • 31.12.2026 • Queen Hall, Helwan</div>
 <button class="music" id="musicBtn" onclick="toggleMusic()">Play Music</button>
-<audio id="song" loop preload="auto" playsinline><source src="samo.mp3" type="audio/mpeg"></audio>
+<audio id="song" loop preload="auto" playsinline><source src="samo_1.mp3" type="audio/mpeg"></audio>
 
 <script>
 const target=new Date('2026-12-31T19:00:00').getTime();
 function tick(){let diff=target-Date.now();if(diff<0)diff=0;document.getElementById('d').textContent=Math.floor(diff/86400000);document.getElementById('h').textContent=Math.floor(diff%86400000/3600000);document.getElementById('m').textContent=Math.floor(diff%3600000/60000);document.getElementById('s').textContent=Math.floor(diff%60000/1000);}setInterval(tick,1000);tick();
 let playing=false;const audio=document.getElementById('song');const btn=document.getElementById('musicBtn');
-audio.addEventListener('error',()=>{btn.textContent='Music file not found';});
 function toggleMusic(){if(!playing){audio.play().then(()=>{playing=true;btn.textContent='Pause Music';}).catch(()=>{btn.textContent='Tap again to play';});}else{audio.pause();playing=false;btn.textContent='Play Music';}}
 </script>
 </body>
