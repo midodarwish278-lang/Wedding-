@@ -3,61 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Alaa & Aya Tamer | Engagement Invitation</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<title>Mohamed & Alaa | Engagement</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Cormorant Garamond',serif;background:#0a0a0a;color:#fff;overflow-x:hidden}
-.topbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:linear-gradient(to bottom,rgba(0,0,0,.85),transparent);font-size:13px;letter-spacing:3px}
-.music-btn{background:rgba(255,255,255,.12);border:1px solid rgba(212,175,55,.6);color:#fff;padding:8px 14px;border-radius:999px;font-size:11px;letter-spacing:2px;cursor:pointer}
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 40px;background:radial-gradient(circle at 50% 20%,rgba(212,175,55,.22),transparent 55%),linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop') center/cover}
-.bismillah{font-family:'Amiri',serif;font-size:22px;color:#e8c96a;margin-bottom:18px}
-.small{letter-spacing:5px;font-size:11px;color:#e8c96a;text-transform:uppercase}
-h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(58px,13vw,105px);line-height:.95;margin:18px 0}
-.invitation{font-style:italic;color:#e8c96a;font-size:19px;margin:8px 0 14px}
-.divider{width:150px;height:1px;background:linear-gradient(to right,transparent,#d4af37,transparent);margin:16px auto}
-p{font-size:18px;line-height:1.6;color:#f3e9d2;max-width:560px}
-.date-box{margin-top:22px;border:1px solid rgba(212,175,55,.5);padding:14px 28px;border-radius:999px;letter-spacing:2px;font-size:14px;background:rgba(0,0,0,.35)}
-.btn{margin-top:18px;background:#d4af37;color:#111;border:none;padding:13px 26px;border-radius:999px;font-weight:700;cursor:pointer}
-.section{padding:56px 20px;text-align:center;max-width:720px;margin:auto}
-.section h2{font-family:'Great Vibes',cursive;font-size:52px;font-weight:400;color:#e8c96a}
-.section h3{letter-spacing:5px;font-size:12px;color:#d4af37;margin-bottom:12px;text-transform:uppercase}
-.count{display:flex;gap:12px;justify-content:center;margin-top:20px}
-.count div{background:#161616;border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:16px 10px;min-width:72px}
+body{font-family:'Cormorant Garamond',serif;background:#0a0805;color:#f5ead0;overflow-x:hidden}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:linear-gradient(to bottom,rgba(0,0,0,.95),transparent)}
+.icon-btn{width:52px;height:52px;border:1.5px solid rgba(212,175,55,.7);border-radius:50%;background:rgba(0,0,0,.5);color:#e8c96a;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.bismillah{font-family:'Amiri',serif;font-size:20px;color:#e8c96a;text-align:center;line-height:1.3}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 20px 50px;position:relative;background:radial-gradient(circle at 50% 10%,rgba(212,175,55,.15),transparent 60%),#0a0805;overflow:hidden}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20% 20%,#d4af37 50%,transparent),radial-gradient(1px 1px at 70% 30%,#fff 50%,transparent),radial-gradient(1.5px 1.5px at 40% 60%,#d4af37 50%,transparent),radial-gradient(1px 1px at 85% 70%,#e8c96a 50%,transparent),radial-gradient(1px 1px at 15% 80%,#fff 50%,transparent),radial-gradient(1.5px 1.5px at 55% 15%,#d4af37 50%,transparent);opacity:.6}
+.hero>*{position:relative;z-index:2}
+.label{font-size:15px;letter-spacing:5px;color:#c9a86a;margin-bottom:18px}
+.hero h1{font-size:68px;line-height:.95;font-weight:600;color:#f5ead0}
+.hero h1 span{font-size:34px;color:#d4af37;display:block;margin:6px 0}
+.sub{font-size:18px;line-height:1.6;color:#d8cda6;max-width:420px;margin:22px auto}
+.gold-line{width:120px;height:1px;background:#d4af37;margin:20px auto;position:relative}
+.gold-line:after{content:'◆';position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#0a0805;padding:0 8px;color:#d4af37;font-size:12px}
+.date-box{border:1px solid rgba(212,175,55,.4);border-radius:16px;padding:16px 22px;margin-top:10px;background:rgba(0,0,0,.4)}
+.date-box b{font-size:24px;letter-spacing:2px;color:#fff}
+.date-box span{font-size:14px;color:#c9a86a;letter-spacing:2px}
+.btn-gold{background:#d4af37;color:#111;border:none;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;cursor:pointer;margin-top:22px}
+.section{padding:50px 20px;text-align:center;max-width:620px;margin:auto}
+.section h2{font-size:38px;color:#fff;margin-bottom:8px}
+.section p{font-size:18px;line-height:1.7;color:#d8cda6}
+.count{display:flex;gap:10px;justify-content:center;margin-top:22px}
+.count div{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:14px 8px;min-width:72px;background:#111}
 .count b{font-size:28px;display:block;color:#e8c96a}
-.count span{font-size:11px;letter-spacing:2px;color:#aaa}
-.card{background:#151515;border:1px solid rgba(212,175,55,.25);border-radius:20px;padding:26px;margin-top:20px}
-input,select{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#0f0f0f;color:#fff;margin-top:12px;font-size:16px}
-.footer{padding:30px;text-align:center;color:#888;font-size:13px;letter-spacing:2px}
+.count span{font-size:12px;color:#aaa;letter-spacing:1px}
+.card{border:1px solid rgba(212,175,55,.35);border-radius:20px;padding:28px 20px;margin:16px 0;background:#111}
+.card h3{font-size:14px;letter-spacing:3px;color:#d4af37;margin-bottom:10px}
+.card b{font-size:26px;color:#fff;display:block;line-height:1.4}
+.card span{font-size:16px;color:#d8cda6}
+input,select{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#0a0a0a;color:#fff;margin-top:10px;font-family:inherit;font-size:16px}
+.music{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#d4af37;color:#111;border:none;padding:12px 22px;border-radius:999px;z-index:99;cursor:pointer;font-weight:700}
+.footer{text-align:center;color:#888;font-size:13px;padding:24px}
 </style>
 </head>
 <body>
-<div class="topbar"><span>M & A</span><span>20 . 02 . 2027</span><button class="music-btn" id="musicBtn" onclick="toggleMusic()">▶ PLAY SONG</button></div>
+<div class="topbar">
+<button class="icon-btn" onclick="toggleMusic()">♫</button>
+<div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<button class="icon-btn" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">≡</button>
+</div>
+
 <div class="hero">
-<div class="bismillah">بسم الله الرحمن الرحيم</div>
-<div class="small">Together With Their Families</div>
-<h1>Mohamed Alaa<br>&<br>Aya Tamer</h1>
-<div class="invitation">Engagement Invitation</div>
-<div class="divider"></div>
-<p>request the pleasure of your company<br>at the celebration of their engagement</p>
-<div class="date-box">SATURDAY • 20 FEBRUARY 2027 • 7:00 PM</div>
-<button class="btn" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">VIEW DETAILS ↓</button>
+<div class="stars"></div>
+<div class="label">TOGETHER WITH THEIR FAMILIES</div>
+<h1>Mohamed<br><span>&</span>Alaa</h1>
+<div class="gold-line"></div>
+<p class="sub">Together with their families, they invite you to celebrate their engagement</p>
+<div class="date-box"><span>التاريخ</span><br><b>31 DECEMBER 2026</b><br><span>من 7 مساءً لـ 11 مساءً</span></div>
+<button class="btn-gold" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">VIEW INVITATION</button>
 </div>
+
 <div class="section" id="details">
-<h3>Countdown</h3>
-<h2>Countdown to Our Engagement</h2>
+<p style="letter-spacing:3px;color:#d4af37;font-size:14px">UNTIL WE CELEBRATE</p>
+<h2>Today is the day</h2>
+<p>Today is the day to celebrate our love story with our closest family and friends.</p>
 <div class="count"><div><b id="d">0</b><span>DAYS</span></div><div><b id="h">0</b><span>HOURS</span></div><div><b id="m">0</b><span>MINUTES</span></div><div><b id="s">0</b><span>SECONDS</span></div></div>
-<div class="card"><h3>When & Where</h3><p>Saturday, 20 February 2027<br>7:00 PM<br>Helwan, Cairo</p><button class="btn" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Helwan+Cairo')">OPEN MAP 📍</button></div>
-<div class="card"><h3>RSVP</h3><p>Please confirm your attendance</p><input id="name" placeholder="Your Name"><select id="attend"><option>Joyfully Accepts</option><option>Regretfully Declines</option></select><button class="btn" style="width:100%" onclick="sendRSVP()">CONFIRM RSVP</button></div>
 </div>
-<div class="footer">MADE WITH LOVE • M & A • 2027</div>
+
+<div class="section">
+<p style="letter-spacing:3px;color:#d4af37;font-size:14px">OUR ENGAGEMENT DAY</p>
+<h2>The Details</h2>
+<div class="card"><h3>THE DATE</h3><b>Wednesday, 31 December 2026</b><span>الأربعاء 31 ديسمبر 2026</span></div>
+<div class="card"><h3>THE TIME</h3><b>From 7:00 PM to 11:00 PM</b><span>من 7 مساءً لـ 11 مساءً</span></div>
+<div class="card"><h3>THE VENUE</h3><b>Queen Hall - قاعة الملكة</b><span>شارع الجبل، مدينة الموظفين، حلوان</span><br><button class="btn-gold" onclick="window.open('https://maps.app.goo.gl/qfbFJMz3NLmyuKyMA?g_st=aw','_blank')">افتح اللوكيشن 📍</button></div>
+</div>
+
+<div class="section">
+<h2>Confirm Your Presence</h2>
+<p>Please confirm your attendance</p>
+<div class="card" style="text-align:left">
+<input id="name" placeholder="Your Name / اسمك">
+<select id="attend"><option>هحضر إن شاء الله - I will attend</option><option>مش هقدر أجي - Can't attend</option></select>
+<button class="btn-gold" style="width:100%" onclick="sendRSVP()">تأكيد الحضور</button>
+</div>
+</div>
+
+<div class="footer">Mohamed & Alaa • 31.12.2026 • Queen Hall, Helwan</div>
+<button class="music" id="musicBtn" onclick="toggleMusic()">▶ تشغيل الأغنية</button>
 <audio id="song" loop preload="auto" playsinline><source src="samo.mp3" type="audio/mpeg"></audio>
+
 <script>
-const target=new Date('2027-02-20T19:00:00').getTime();
+const target=new Date('2026-12-31T19:00:00').getTime();
 function tick(){let diff=target-Date.now();if(diff<0)diff=0;document.getElementById('d').textContent=Math.floor(diff/86400000);document.getElementById('h').textContent=Math.floor(diff%86400000/3600000);document.getElementById('m').textContent=Math.floor(diff%3600000/60000);document.getElementById('s').textContent=Math.floor(diff%60000/1000);}setInterval(tick,1000);tick();
 let playing=false;const audio=document.getElementById('song');const btn=document.getElementById('musicBtn');
-function toggleMusic(){if(!playing){audio.play().then(()=>{playing=true;btn.textContent='⏸ PAUSE SONG';}).catch(()=>{});}else{audio.pause();playing=false;btn.textContent='▶ PLAY SONG';}}
-function sendRSVP(){let n=document.getElementById('name').value||'Guest';let a=document.getElementById('attend').value;window.open('https://wa.me/201000000000?text='+encodeURIComponent('Hi, I am '+n+' - '+a+' for Mohamed & Aya Engagement'));}
+function toggleMusic(){if(!playing){audio.play().then(()=>{playing=true;btn.textContent='⏸ إيقاف الأغنية';}).catch(()=>{});}else{audio.pause();playing=false;btn.textContent='▶ تشغيل الأغنية';}}
+function sendRSVP(){let n=document.getElementById('name').value||'ضيف';let a=document.getElementById('attend').value;window.open('https://wa.me/201000000000?text='+encodeURIComponent('أنا '+n+' - '+a+' لخطوبة محمد وآلاء'));}
 </script>
 </body>
 </html>
